@@ -1,0 +1,74 @@
+
+
+.detalhesItem {
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Centraliza verticalmente */
+    height: 500px; /* O pai deve ter altura definida */
+  }
+
+.detalhesItem p{
+    color: black!important;
+}
+
+.detalhesImg img{
+    width: 100%;
+    max-width: 800px;
+}
+
+.banner01{
+    margin-top: 65px!important;
+}
+
+Footer {
+    background-color: #333;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    bottom: -50px!important;
+    left: 0;
+    width: 100%;
+  }
+  
+.addCarrinho{
+    background-color: burlywood;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-weight: 700!important;
+    text-transform: uppercase;
+    margin-top: 20px;
+}
+
+.addFavoritos{
+    background-color: rgb(0, 0, 0);
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-weight: 700!important;
+    text-transform: uppercase;
+    margin-top: 20px;
+    color: white!important;
+}
+
+.addCarrinho:hover{
+    background-color: burlywood!important;
+}
+
+.addFavoritos:hover{
+    background-color: black!important;
+    color: white!important;
+}
+
+.badge {
+    width: 100px;
+}
+
+.badge1{
+    background-color: rgb(141, 93, 30) ;
+    color: white!important;
+}
+
+.badge2{
+    background-color: rgb(239, 169, 79) ;
+}
